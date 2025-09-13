@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: din-next-w01-light, sans-serif;
+}
+body{
+    /* background-image: url(first.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    width: 100vw; */
+    margin: 0;           
+    padding: 0;
+}
+:root{
+  --color : #ffffff;
+  --text-color : #2F2E2E;
+}
+
+.fixed-bg {
+    background-image: url("first.jpg");   
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1; 
+}
+.center-navbar {
+  display: flex;
+  justify-content: center;
+}
+nav{
+    background-color: #333;
+    margin: 0;
+}
+.navbar-toggler {
+  border: none; 
+  position: relative;
+  left: 8em;
+}
+
+ @media (max-width: 767.98px) {
+      .navbar-collapse {
+        background-color: rgba(255, 255, 255, 0.235) !important;
+        /* backdrop-filter: blur(100px); */
+        padding: 1rem;
+        border-radius: 2%;
+      }
+
+      .navbar-nav .nav-link {
+        color: var(--color) !important; /* dark text */
+      }
+
+      .navbar-nav .nav-item :hover {
+        color: #B0AAA9 !important;
+      }
+    }
+
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.nav-link{
+    color: var(--color);
+    font-family:  din-next-w01-light, sans-serif;
+}
+.nav-link img{
+    margin-right: 0.7rem;
+}
+.nav-item :hover{
+    color: #B0AAA9;
+}
+.content {
+    position: relative;
+    z-index: 1;
+    padding-top: 80px; /* navbar ke niche thoda gap */
+    color: white;
+}
+.content span h1{
+   font-family: Arial, Helvetica, sans-serif;
+   margin-top: 12rem;
+   color: var(--color);
+   font-size: 3rem;
+   font-weight: 700;
+   text-shadow: 5px 5px 5px  black;
+}
+.content span h6{
+  color: var(--color);
+  margin-top: 1rem;
+  font-size: 1.7rem;
+  font-weight: 100;
+  text-shadow: 5px 5px 10px  black;
+}
+.content a{
+  text-decoration: none;
+  color: var(--color);
+}
+.content .a-link{
+  margin: 25rem 0 3rem;
+}
+.black-bg{
+    background-image: url(black-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    /* width: 100vw; */
+    z-index: -1; 
+}
+.service h6{
+  color: var(--color);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 100;
+}
+/* .service div{
+  color: #ffffff;
+  line-height: 1rem;
+} */
+/* .service-contain{
+  margin-top : 5rem;
+} */
+.service-contain img{
+  border: 4px solid white;
+  border-radius: 50%;
+}
+.our-work div{
+  color: var(--text-color);
+}
+.our-work img{
+  margin: 0 !important;
+  /* padding: 0 !important; */
+}
+.abt-img{
+  background-image: url(abt-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100vw;
+  height: 100vh;
+}
+.abt-contain{
+  margin: 7%;
+  padding: 5%;
+  color: var(--text-color);
+}
+.last-img{
+  background-image: url(lastImage.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  width: 100vw;
+  height: 100vh;
+}
+.last-bg{
+  background-image: url(last-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100vw;
+}
+.find-Us-conatain{
+    margin: auto;
+} 
+@media (min-width: 768px) {
+  .find-Us-conatain{
+    margin: 0 8% ;
+  }
+}
+@media (min-width: 1024px) {
+  .find-Us-conatain{
+    margin: 0 18%;
+  }
+}
+
+.last-left-contain{
+  margin: 5%;
+  color: var(--text-color);
+}
+.last-left-contain a{
+  text-decoration: none;
+  color: var(--text-color);
+}
+.last-left-contain span{
+  display: inline-block;
+  margin: 5%;
+}
+
+
+
+
+
+
+
+/* log In page */
+
+.logIn{
+  background-color: #2F2E2E;
+}
